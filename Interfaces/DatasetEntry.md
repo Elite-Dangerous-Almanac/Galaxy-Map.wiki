@@ -1,0 +1,81 @@
+# Interface: DatasetEntry
+
+Imported from `@elite-dangerous-almanac/galaxy-map`.
+
+One entry of the catalog, as the host writes it.
+
+## Properties
+
+### bounds?
+
+> `readonly` `optional` **bounds?**: [`BrowseBounds`](BrowseBounds)
+
+Where the set lives. An entry that names none restores the map's own option.
+
+***
+
+### collection?
+
+> `readonly` `optional` **collection?**: `string`
+
+The group the dialog lists the entry under.
+
+***
+
+### description?
+
+> `readonly` `optional` **description?**: `string`
+
+What the set holds, as a paragraph.
+
+***
+
+### id
+
+> `readonly` **id**: `string`
+
+The identity of the entry. `loadDataset` takes it.
+
+***
+
+### label
+
+> `readonly` **label**: `string`
+
+The name the HUD shows.
+
+***
+
+### region?
+
+> `readonly` `optional` **region?**: `string`
+
+Where in the galaxy the set holds records.
+
+***
+
+### systemCount?
+
+> `readonly` `optional` **systemCount?**: `number`
+
+How many systems the set holds.
+
+***
+
+### view?
+
+> `readonly` `optional` **view?**: [`DatasetView`](DatasetView)
+
+Where the camera opens on a load of this entry.
+
+## Methods
+
+### load()
+
+> **load**(): [`DatasetContent`](DatasetContent) \| `Promise`\<[`DatasetContent`](DatasetContent)\>
+
+Reads the set. The library calls it and adds what comes back.
+
+#### Returns
+
+[`DatasetContent`](DatasetContent) \| `Promise`\<[`DatasetContent`](DatasetContent)\>
