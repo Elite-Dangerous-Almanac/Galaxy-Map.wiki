@@ -10,6 +10,8 @@ import { nebulae } from '@elite-dangerous-almanac/galaxy-map/nebulae';
 const map = createGalaxyMap(canvas, { nebulae });
 ```
 
+[Run this example](https://elite-dangerous-almanac.github.io/Galaxy-Map/examples/the-nebulae/)
+
 Asking for them adds **2,912,225 bytes** of volume files, transfer tables and the index
 to your build. A build that never imports the subpath carries none of it.
 

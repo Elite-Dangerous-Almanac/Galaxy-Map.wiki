@@ -20,6 +20,8 @@ map.addSpheres(zones);
 map.addLines(routes);
 ```
 
+[Run this example](https://elite-dangerous-almanac.github.io/Galaxy-Map/examples/spheres-and-lines/)
+
 A shape is drawn and is never picked: none hovers, none is selected, and `systemAt` reads
 none. A line point is a game coordinate or a system the map resolves when the line is
 added. A sphere draws as a shell and washes the markers inside it and behind it.

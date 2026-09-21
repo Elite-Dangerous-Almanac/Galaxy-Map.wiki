@@ -75,6 +75,7 @@
 <details>
   <summary><b>Variables</b></summary>
 
+- [MAX_SYSTEMS](MAX_SYSTEMS)
 - [nebulae](nebulae)
 
 </details>

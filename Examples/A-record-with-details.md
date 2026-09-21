@@ -13,12 +13,17 @@ const beacon: SystemRecordInput = {
   description:
     'A **Guardian beacon** points to a ruins site.\n\n' +
     '- Read [the survey](https://example.test/survey)',
-  images: [{ url: '/pictures/beacon.jpg', caption: 'The beacon' }],
-  icons: ['titan', { url: '/icons/ruins.svg', color: [255, 154, 60] }],
+  images: [{ url: '../../demo-images/ruins-site.svg', caption: 'The ruins site' }],
+  icons: [
+    'titan',
+    { url: '../../demo-images/structure-site.svg', color: [255, 154, 60] },
+  ],
 };
 
 map.addSystems([beacon]);
 ```
+
+[Run this example](https://elite-dangerous-almanac.github.io/Galaxy-Map/examples/a-record-with-details/)
 
 The HUD draws `description` as a small Markdown subset, with its own parser: it builds
 DOM nodes one at a time and sets no `innerHTML`, so raw HTML in your text draws as text.

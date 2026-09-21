@@ -151,5 +151,5 @@ none opens on nothing new. A value that is not a boolean takes the default.
 > `readonly` `optional` **systemNames?**: `boolean`
 
 True starts the map with the marker name labels on. The labels are off unless the
-options ask for them, because a set of 10,000 systems opens on a screen of labels
+options ask for them, because a set of 50,000 systems opens on a screen of labels
 otherwise. A value that is not a boolean takes the default.

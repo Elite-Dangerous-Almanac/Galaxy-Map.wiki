@@ -9,7 +9,7 @@ import type { SystemIconInput } from '@elite-dangerous-almanac/galaxy-map';
 const icons: SystemIconInput[] = [
   'titan',
   'mission',
-  { url: '/icons/ruins.svg', color: [255, 154, 60] },
+  { url: '../../demo-images/ruins-site.svg', color: [255, 154, 60] },
 ];
 
 map.addSystems([
@@ -21,6 +21,8 @@ map.addSystems([
   },
 ]);
 ```
+
+[Run this example](https://elite-dangerous-almanac.github.io/Galaxy-Map/examples/the-system-icons/)
 
 An entry takes one of two forms. A string names a built-in symbol, which the package
 ships as a vector file of its own. An object names a vector the host serves, with the

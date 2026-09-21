@@ -9,28 +9,27 @@ import { createGalaxyMap } from '@elite-dangerous-almanac/galaxy-map';
 const map = createGalaxyMap(canvas, {
   grid: true,
   systemNames: true,
-  loadingImage: '/loader.svg',
   hud: {
     title: 'GALACTIC CARTOGRAPHICS',
     infoFields: { region: false },
     lockedOptions: ['grid'],
-    details: async (system, signal) => {
-      const answer = await fetch(`/systems/${system.name}`, { signal });
-      const held = (await answer.json()) as { about: string; faction: string };
-      return {
-        description: held.about,
-        values: [{ label: 'FACTION', value: held.faction, copy: held.faction }],
-        actions: [{ label: 'LOG RECORD', onSelect: (record) => console.log(record) }],
-      };
-    },
+    details: async (system) => ({
+      description: `The host wrote this panel for ${system.name}.`,
+      values: [{ label: 'FACTION', value: 'Federation', copy: 'Federation' }],
+      actions: [{ label: 'LOG RECORD', onSelect: (record) => console.log(record) }],
+    }),
   },
 });
 ```
 
+[Run this example](https://elite-dangerous-almanac.github.io/Galaxy-Map/examples/the-hud/)
+
 The HUD loads by dynamic import, so `map.hud` is null until `ready` settles.
 
-`details` runs once for each system the panel opens on, never per frame. The map aborts
-`signal` when the selection moves, so a host that fetches passes the signal on.
+`details` runs once for each system the panel opens on, never per frame. The sample above
+writes its panel and reads no network. A host that fetches takes `signal` from the same
+argument and passes it to the request, because the map aborts `signal` when the selection
+moves.
 `infoFields` turns a worked-out field off, and `lockedOptions` holds a map option at your
 setting and draws no switch for it.
 

@@ -9,9 +9,21 @@ const map = createGalaxyMap(canvas, {
   interaction: { select: false },
 });
 
+map.addCategories([{ name: 'Landmark', color: [255, 255, 255] }]);
+map.addSystems([
+  { name: 'Sol', coords: { x: 0, y: 0, z: 0 }, categories: ['Landmark'] },
+  {
+    name: 'Achenar',
+    coords: { x: 67.5, y: -119.46, z: 24.84 },
+    categories: ['Landmark'],
+  },
+]);
+
 const end = await map.flyTo({ system: 'Achenar', distance: 200 });
 // 'landed', or 'interrupted' where a user input or a second flight cut it short
 ```
+
+[Run this example](https://elite-dangerous-almanac.github.io/Galaxy-Map/examples/the-camera/)
 
 `bounds` is how much of the space the user may browse. `unrestricted` is the default,
 `auto` is the box that holds every system of the set, and `sphere` is a ball. The bound
@@ -32,6 +44,8 @@ const fragment = encodeView(map.getView());
 const read = decodeView(fragment);
 if (read !== null) map.setView(read);
 ```
+
+[Run this example](https://elite-dangerous-almanac.github.io/Galaxy-Map/examples/the-view-in-a-url/)
 
 `getView`, `setView` and `onViewChange` read and write the view. The three URL calls are
 pure, so you need no map to save a view or to load one.
