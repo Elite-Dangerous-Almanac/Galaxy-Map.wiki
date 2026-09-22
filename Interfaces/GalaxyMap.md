@@ -281,18 +281,6 @@ Reads one category of the table as a copy, or null outside it.
 
 ***
 
-### getCursorMarkerVisible()
-
-> **getCursorMarkerVisible**(): `boolean`
-
-True while the cursor marker draws.
-
-#### Returns
-
-`boolean`
-
-***
-
 ### getDatasets()
 
 > **getDatasets**(): [`DatasetInfo`](DatasetInfo)[]
@@ -507,6 +495,18 @@ True when the markers of a category draw. False for a name the table lacks.
 ##### name
 
 `string`
+
+#### Returns
+
+`boolean`
+
+***
+
+### isCursorMarkerVisible()
+
+> **isCursorMarkerVisible**(): `boolean`
+
+True while the cursor marker draws.
 
 #### Returns
 
