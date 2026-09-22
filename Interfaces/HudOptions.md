@@ -6,6 +6,17 @@ What the host asks the HUD for. Every field is optional.
 
 ## Properties
 
+### datasetArrows?
+
+> `readonly` `optional` **datasetArrows?**: `boolean`
+
+Draws a previous button and a next button around the dataset field, and an
+`i / n` counter after them. Each arrow loads the entry beside the loaded one in
+catalog order. It is false by default, and a value that is not a boolean reads as
+false.
+
+***
+
 ### host?
 
 > `readonly` `optional` **host?**: `HTMLElement`

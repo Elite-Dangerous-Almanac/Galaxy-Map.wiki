@@ -66,7 +66,10 @@ How many systems the set holds.
 
 > `readonly` `optional` **view?**: [`DatasetView`](DatasetView)
 
-Where the camera opens on a load of this entry.
+Where the camera opens on a load of this entry. An entry that names `bounds` and a
+`view` of `fit: 'systems'` alone holds the camera where the user put it, whenever
+the camera already shows the new set. `DatasetView` states the five conditions and
+the two ways to keep the frame on every load.
 
 ## Methods
 

@@ -478,6 +478,24 @@ True where the map was built with a nebula source it can read.
 
 ***
 
+### hasSystemIcons()
+
+> **hasSystemIcons**(): `boolean`
+
+True while at least one record on the map named at least one icon. The HUD reads it
+to decide whether a **System icons** switch would move anything.
+
+The reading **rises** when a record that names an icon is added, and it **falls only
+when the system set is cleared**. A record that is replaced by one with no icon
+leaves the reading true, because a correction would need a sweep of the set. The
+call costs one read of a count and walks nothing.
+
+#### Returns
+
+`boolean`
+
+***
+
 ### isCategoryVisible()
 
 > **isCategoryVisible**(`name`): `boolean`
