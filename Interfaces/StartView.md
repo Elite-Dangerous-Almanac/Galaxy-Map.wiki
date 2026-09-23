@@ -5,10 +5,6 @@ Imported from `@elite-dangerous-almanac/galaxy-map`.
 The camera a host asks the map to open at. `cursor` and `system` name the same field
 two ways, and `cursor` wins where the host gives both.
 
-## Extended by
-
-- [`DatasetView`](DatasetView)
-
 ## Properties
 
 ### cursor?

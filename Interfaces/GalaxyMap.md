@@ -574,8 +574,8 @@ How many lines the shape set holds.
 
 Loads one dataset of the catalog: it calls the entry's `load()`, empties the set and
 the table, and reads the two arrays that came back. A failed load leaves the map
-with the set it already had. A second call while a first one runs wins, and the
-first rejects as cancelled.
+with the set it already had. A second call while a first one runs wins: the map
+aborts the signal it gave the first `load()`, and the first rejects as cancelled.
 
 #### Parameters
 

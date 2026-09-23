@@ -64,7 +64,7 @@ How many systems the set holds.
 
 ### view?
 
-> `readonly` `optional` **view?**: [`DatasetView`](DatasetView)
+> `readonly` `optional` **view?**: `ViewInput`
 
 Where the camera opens on a load of this entry. An entry that names `bounds` and a
 `view` of `fit: 'systems'` alone holds the camera where the user put it, whenever
@@ -75,9 +75,19 @@ the two ways to keep the frame on every load.
 
 ### load()
 
-> **load**(): [`DatasetContent`](DatasetContent) \| `Promise`\<[`DatasetContent`](DatasetContent)\>
+> **load**(`signal`): [`DatasetContent`](DatasetContent) \| `Promise`\<[`DatasetContent`](DatasetContent)\>
 
 Reads the set. The library calls it and adds what comes back.
+
+The map aborts `signal` when a later load starts and when the map is disposed while
+this load is in flight. A load that fetches passes the signal to `fetch`, so a
+download that nobody reads stops. A load that declares no parameter still fits.
+
+#### Parameters
+
+##### signal
+
+`AbortSignal`
 
 #### Returns
 

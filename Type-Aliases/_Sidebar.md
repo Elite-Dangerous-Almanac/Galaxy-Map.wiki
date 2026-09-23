@@ -28,7 +28,6 @@
 - [DatasetEntry](DatasetEntry)
 - [DatasetInfo](DatasetInfo)
 - [DatasetLoadResult](DatasetLoadResult)
-- [DatasetView](DatasetView)
 - [FlyToOptions](FlyToOptions)
 - [FlyToTarget](FlyToTarget)
 - [FragmentWriter](FragmentWriter)
@@ -64,6 +63,7 @@
   <summary><b>Type Aliases</b></summary>
 
 - [BrowseBounds](BrowseBounds)
+- [DatasetView](DatasetView)
 - [FlightOutcome](FlightOutcome)
 - [HudMapOption](HudMapOption)
 - [LinePoint](LinePoint)

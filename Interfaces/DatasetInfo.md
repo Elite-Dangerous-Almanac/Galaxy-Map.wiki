@@ -50,4 +50,4 @@ One entry as a reader of the handle sees it. It carries no `load`.
 
 ### view?
 
-> `readonly` `optional` **view?**: [`DatasetView`](DatasetView)
+> `readonly` `optional` **view?**: `ViewInput`
